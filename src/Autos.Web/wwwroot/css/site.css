@@ -1,0 +1,12 @@
+body {
+  background-color: #f5f7fa;
+}
+
+.table td,
+.table th {
+  vertical-align: middle;
+}
+
+.validation-summary-errors ul {
+  margin-left: 1rem;
+}

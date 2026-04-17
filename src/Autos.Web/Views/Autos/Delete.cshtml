@@ -1,0 +1,24 @@
+@model AutoViewModel
+@{
+    ViewData["Title"] = "Eliminar auto";
+}
+
+<div class="box">
+    <h1 class="title is-4 has-text-danger">Eliminar auto</h1>
+    <p class="mb-4">¿Seguro que deseas eliminar este registro?</p>
+
+    <div class="content mb-5">
+        <p><strong>Marca:</strong> @Model.Marca</p>
+        <p><strong>Modelo:</strong> @Model.Modelo</p>
+        <p><strong>Año:</strong> @Model.Anio</p>
+        <p><strong>Tipo de auto:</strong> @Model.TipoAuto</p>
+    </div>
+
+    <form asp-action="Delete" method="post">
+        <input type="hidden" asp-for="Id" />
+        <div class="buttons">
+            <button type="submit" class="button is-danger">Eliminar</button>
+            <a asp-action="Index" class="button is-light">Cancelar</a>
+        </div>
+    </form>
+</div>

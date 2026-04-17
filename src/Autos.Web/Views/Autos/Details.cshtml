@@ -1,0 +1,32 @@
+@model AutoViewModel
+@{
+    ViewData["Title"] = "Detalle del auto";
+}
+
+<div class="box">
+    <div class="level">
+        <div class="level-left">
+            <h1 class="title is-4">Detalle del auto</h1>
+        </div>
+        <div class="level-right">
+            <div class="buttons">
+                <a class="button is-info is-light" asp-action="Edit" asp-route-id="@Model.Id">Editar</a>
+                <a class="button is-light" asp-action="Index">Volver</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="content">
+        <p><strong>ID:</strong> @Model.Id</p>
+        <p><strong>Marca:</strong> @Model.Marca</p>
+        <p><strong>Modelo:</strong> @Model.Modelo</p>
+        <p><strong>Año:</strong> @Model.Anio</p>
+        <p><strong>Tipo de auto:</strong> @Model.TipoAuto</p>
+        <p><strong>Cantidad de asientos:</strong> @Model.CantidadAsientos</p>
+        <p><strong>Color:</strong> @Model.Color</p>
+        <p><strong>Número de puertas:</strong> @Model.NumeroPuertas</p>
+        <p><strong>Transmisión:</strong> @Model.Transmision</p>
+        <p><strong>Fecha de creación:</strong> @Model.FechaCreacion.ToString("yyyy-MM-dd HH:mm:ss")</p>
+        <p><strong>Última actualización:</strong> @(Model.FechaActualizacion?.ToString("yyyy-MM-dd HH:mm:ss") ?? "-")</p>
+    </div>
+</div>

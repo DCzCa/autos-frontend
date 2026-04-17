@@ -1,0 +1,68 @@
+@model AutoViewModel
+<div asp-validation-summary="ModelOnly" class="notification is-danger is-light"></div>
+
+<div class="columns is-multiline">
+    <div class="column is-half">
+        <label asp-for="Marca" class="label"></label>
+        <div class="control">
+            <input asp-for="Marca" class="input" />
+        </div>
+        <span asp-validation-for="Marca" class="help is-danger"></span>
+    </div>
+
+    <div class="column is-half">
+        <label asp-for="Modelo" class="label"></label>
+        <div class="control">
+            <input asp-for="Modelo" class="input" />
+        </div>
+        <span asp-validation-for="Modelo" class="help is-danger"></span>
+    </div>
+
+    <div class="column is-one-third">
+        <label asp-for="Anio" class="label"></label>
+        <div class="control">
+            <input asp-for="Anio" class="input" />
+        </div>
+        <span asp-validation-for="Anio" class="help is-danger"></span>
+    </div>
+
+    <div class="column is-one-third">
+        <label asp-for="TipoAuto" class="label"></label>
+        <div class="control">
+            <input asp-for="TipoAuto" class="input" />
+        </div>
+        <span asp-validation-for="TipoAuto" class="help is-danger"></span>
+    </div>
+
+    <div class="column is-one-third">
+        <label asp-for="CantidadAsientos" class="label"></label>
+        <div class="control">
+            <input asp-for="CantidadAsientos" class="input" />
+        </div>
+        <span asp-validation-for="CantidadAsientos" class="help is-danger"></span>
+    </div>
+
+    <div class="column is-one-third">
+        <label asp-for="Color" class="label"></label>
+        <div class="control">
+            <input asp-for="Color" class="input" />
+        </div>
+        <span asp-validation-for="Color" class="help is-danger"></span>
+    </div>
+
+    <div class="column is-one-third">
+        <label asp-for="NumeroPuertas" class="label"></label>
+        <div class="control">
+            <input asp-for="NumeroPuertas" class="input" />
+        </div>
+        <span asp-validation-for="NumeroPuertas" class="help is-danger"></span>
+    </div>
+
+    <div class="column is-one-third">
+        <label asp-for="Transmision" class="label"></label>
+        <div class="control">
+            <input asp-for="Transmision" class="input" />
+        </div>
+        <span asp-validation-for="Transmision" class="help is-danger"></span>
+    </div>
+</div>

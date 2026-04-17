@@ -1,0 +1,21 @@
+@model AutoViewModel
+@{
+    ViewData["Title"] = "Crear auto";
+}
+
+<div class="box">
+    <h1 class="title is-4">Crear auto</h1>
+
+    <form asp-action="Create" method="post">
+        @Html.Partial("_Form", Model)
+
+        <div class="buttons mt-4">
+            <button type="submit" class="button is-primary">Guardar</button>
+            <a asp-action="Index" class="button is-light">Cancelar</a>
+        </div>
+    </form>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
